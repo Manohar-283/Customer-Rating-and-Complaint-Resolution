@@ -1,0 +1,52 @@
+<template>
+    <lightning-card title="Customer Complaint Dashboard"
+                    icon-name="standard:case">
+
+        <div class="slds-grid slds-wrap slds-p-around_medium">
+
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-p-around_x-small">
+                <div class="slds-box slds-theme_info">
+                    <p>Total Complaints</p>
+                    <h1 class="slds-text-heading_large">{totalComplaints}</h1>
+                </div>
+            </div>
+
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-p-around_x-small">
+                <div class="slds-box slds-theme_error">
+                    <p>High Priority</p>
+                    <h1 class="slds-text-heading_large">{highPriority}</h1>
+                </div>
+            </div>
+
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-p-around_x-small">
+                <div class="slds-box slds-theme_success">
+                    <p>New Complaints</p>
+                    <h1 class="slds-text-heading_large">{newComplaints}</h1>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slds-p-around_medium">
+            <h2 class="slds-text-heading_medium slds-m-bottom_medium">
+                Complaint Records
+            </h2>
+
+            <template if:true={complaints}>
+                <lightning-datatable
+                    key-field="Id"
+                    data={complaints}
+                    columns={columns}
+                    hide-checkbox-column>
+                </lightning-datatable>
+            </template>
+
+            <template if:true={error}>
+                <p class="slds-text-color_error">
+                    Unable to load complaints.
+                </p>
+            </template>
+        </div>
+
+    </lightning-card>
+</template>
