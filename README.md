@@ -119,6 +119,7 @@ CustomerComplaintManagement/
 |-- package.json
 |-- sfdx-project.json
 |-- README.md
+```
 
 ## 9. Installation Requirements
 
