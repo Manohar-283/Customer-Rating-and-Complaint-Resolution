@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Complaint_Description_Required</fullName>
+    <active>true</active>
+    <description>Ensures every customer complaint contains a description.</description>
+    <errorConditionFormula>ISBLANK(Complaint_Description__c)</errorConditionFormula>
+    <errorDisplayField>Complaint_Description__c</errorDisplayField>
+    <errorMessage>Please provide a description of your complaint.</errorMessage>
+</ValidationRule>

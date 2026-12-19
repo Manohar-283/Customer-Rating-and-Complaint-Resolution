@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Customer_Phone</fullName>
+    <active>true</active>
+    <description>Ensures customer phone numbers contain exactly 10 digits when provided.</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Customer_Phone__c)),
+    NOT(REGEX(Customer_Phone__c, &quot;^[0-9]{10}$&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>Customer_Phone__c</errorDisplayField>
+    <errorMessage>Please enter a valid 10-digit phone number.</errorMessage>
+</ValidationRule>

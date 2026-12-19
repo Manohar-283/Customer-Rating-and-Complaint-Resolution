@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Rating_Date</fullName>
+    <active>true</active>
+    <description>Prevents customers from entering a future rating date.</description>
+    <errorConditionFormula>Rating_Date__c &gt; TODAY()</errorConditionFormula>
+    <errorDisplayField>Rating_Date__c</errorDisplayField>
+    <errorMessage>Rating date cannot be in the future.</errorMessage>
+</ValidationRule>

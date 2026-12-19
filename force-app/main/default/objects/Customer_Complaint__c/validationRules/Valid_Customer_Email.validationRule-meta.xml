@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Customer_Email</fullName>
+    <active>true</active>
+    <description>Ensures customer email addresses contain a valid email format.</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Customer_Email__c)),
+    NOT(REGEX(Customer_Email__c, &quot;^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>Customer_Email__c</errorDisplayField>
+    <errorMessage>Please enter a valid customer email address.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Resolution_Time</fullName>
+    <active>true</active>
+    <description>Ensures resolution time cannot be negative.</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Resolution_Time__c)),
+    Resolution_Time__c &lt; 0
+)</errorConditionFormula>
+    <errorDisplayField>Resolution_Time__c</errorDisplayField>
+    <errorMessage>Resolution time cannot be negative.</errorMessage>
+</ValidationRule>

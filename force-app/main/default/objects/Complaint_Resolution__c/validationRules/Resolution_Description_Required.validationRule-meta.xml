@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resolution_Description_Required</fullName>
+    <active>true</active>
+    <description>Ensures a resolution description is provided when the resolution status is Resolved.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Resolution_Status__c, &quot;Resolved&quot;),
+    ISBLANK(Resolution_Date__c)
+)</errorConditionFormula>
+    <errorDisplayField>Resolution_Date__c</errorDisplayField>
+    <errorMessage>Enter the resolution date before marking the complaint as Resolved.</errorMessage>
+</ValidationRule>
