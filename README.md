@@ -2,19 +2,19 @@
 
 A Salesforce CRM application designed to manage customer complaints, automate complaint assignment, track resolutions, collect customer feedback, and analyse customer satisfaction.
 
-## Project Overview
+## 1. Project Overview
 
 The Customer Rating & Complaint Resolution System provides a centralized platform for managing customer complaints and improving customer service operations.
 
 The application helps support employees register complaints, assign them for resolution, track complaint status, and collect customer ratings and feedback.
 
-## Problem Statement
+## 2. Problem Statement
 
 Managing customer complaints manually through emails and spreadsheets makes it difficult to track complaint progress, assign responsibilities, maintain customer information, and measure customer satisfaction.
 
 This project addresses these challenges using Salesforce CRM automation and reporting capabilities.
 
-## Objectives
+## 3. Objectives
 
 - Centralize customer complaint records.
 - Register and manage customer information.
@@ -25,7 +25,7 @@ This project addresses these challenges using Salesforce CRM automation and repo
 - Generate reports and dashboards.
 - Improve customer service efficiency.
 
-## Technologies Used
+## 4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -34,38 +34,110 @@ This project addresses these challenges using Salesforce CRM automation and repo
 | Lightning Web Components | User interface |
 | Salesforce Flows | Process automation |
 | SOQL | Salesforce data queries |
+| Salesforce CLI | Salesforce development |
 | Git | Version control |
 | GitHub | Source code repository |
-| VS Code | Salesforce development |
+| Visual Studio Code | Development environment |
 
+## 5. Salesforce Components
 
-### Reports and Dashboard
-- Complaint analysis and reporting.
-## Project Structure
-│           └── lwc/
-│
-├── .gitignore
-├── .forceignore
-├── sfdx-project.json
-└── README.md
-```
-## Installation Requirements
+### Custom Objects
+- Customer Complaint
+- Customer Rating
+- Complaint Resolution
+
+Salesforce Contacts are used for customer management.
+
+### Apex Classes
+- ComplaintManagementController
+- CustomerRatingController
+- ComplaintResolutionController
+
+### Apex Triggers
+- CustomerComplaintTrigger
+- ComplaintResolutionTrigger
+
+### Apex Test Classes
+- ComplaintManagementControllerTest
+- CustomerRatingControllerTest
+- ComplaintResolutionControllerTest
+- CustomerComplaintTriggerTest
+- ComplaintResolutionTriggerTest
+
+### Lightning Web Components
+- complaintDashboard
+- customerRatingForm
+- complaintResolutionPanel
+
+### Salesforce Flows
+1. Auto Assign New Complaints
+2. Set New Complaint Status
+3. Update Complaint Status on Resolution
+4. Send Customer Resolution Email
+5. Escalate High Priority Complaints
+
+## 6. Reports and Dashboard
+
+### Reports
+- Total Customer Complaints
+- Customer Ratings Analysis
+- Complaint Resolution Analysis
+
+### Dashboard
+Customer Complaint Management Dashboard
+
+## 7. Key Features
+
+- Customer registration and management.
+- Complaint registration.
+- Automatic complaint assignment.
+- Complaint status tracking.
+- Complaint resolution management.
+- Customer email notifications.
+- Customer rating and feedback collection.
+- Reports and dashboard analytics.
+
+## 8. Project Structure
+
+```text
+CustomerComplaintManagement/
+|
+|-- config/
+|-- scripts/
+|-- force-app/
+|   |-- main/
+|       |-- default/
+|           |-- classes/
+|           |-- triggers/
+|           |-- lwc/
+|               |-- complaintDashboard/
+|               |-- customerRatingForm/
+|               |-- complaintResolutionPanel/
+|
+|-- .gitignore
+|-- .forceignore
+|-- package.json
+|-- sfdx-project.json
+|-- README.md
+
+## 9. Installation Requirements
 
 - Salesforce Developer Edition account
 - Salesforce CLI
 - Visual Studio Code
 - Salesforce Extension Pack
+- Git
 
-## Future Enhancements
+## 10. Future Enhancements
 
 - Customer-facing complaint submission portal.
 - Advanced complaint analytics.
 - Improved employee performance tracking.
 - Additional notification mechanisms.
 
-## Project Information
+## 11. Project Information
 
-**Project:** Customer Rating & Complaint Resolution System
+**Project Title:** Customer Rating & Complaint Resolution System
 
 **Domain:** Customer Relationship Management
 
@@ -73,20 +145,10 @@ This project addresses these challenges using Salesforce CRM automation and repo
 
 **Developer:** Raja Manohar
 
-**GitHub Repository:**  
+**GitHub Repository:**
+
 https://github.com/Manohar-283/Customer-Rating-and-Complaint-Resolution
 
 ---
 
-This project was developed as a Salesforce CRM application to demonstrate Salesforce development, automation, Apex programming, Lightning Web Components, and reporting.- Git
-
-├── package.json
-├── config/
-├── scripts/
-│
-│       └── default/
-│           ├── classes/
-├── force-app/
-│   └── main/
-
-
+This project demonstrates Salesforce application development using Apex programming, Lightning Web Components, Salesforce Flows, automation, validation rules, and reporting.
